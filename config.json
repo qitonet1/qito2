@@ -1,0 +1,594 @@
+{
+  "api": {
+    "services": [
+      "HandlerService",
+      "LoggerService",
+      "StatsService"
+    ],
+    "tag": "api"
+  },
+  "burstObservatory": null,
+  "dns": null,
+  "fakedns": null,
+  "inbounds": [
+    {
+      "listen": "127.0.0.1",
+      "port": 62789,
+      "protocol": "tunnel",
+      "settings": {
+        "address": "127.0.0.1"
+      },
+      "sniffing": null,
+      "streamSettings": null,
+      "tag": "api"
+    },
+    {
+      "listen": "0.0.0.0",
+      "port": 35956,
+      "protocol": "shadowsocks",
+      "settings": {
+        "clients": [
+          {
+            "email": "bzknr9ne",
+            "method": "chacha20-ietf-poly1305",
+            "password": "efyCY7Z7/oIfKaWzmFTUR+JYCO6KuutviYC+UZRK+X0="
+          },
+          {
+            "email": "1..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "V9mYhAYoTQ9KkCyDzvs6DGN0EYvE+9Ddqmg3564H3A8="
+          },
+          {
+            "email": "2..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "55w6dQsaAN8omG6NuCCyWbkuTfdv+MX+WEYtUrh+/uc="
+          },
+          {
+            "email": "3..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "+GGhqUTAvXgBtNjW+Xlpr0gcoZLhwx77+9PSJzcGsQ0="
+          },
+          {
+            "email": "4..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "MZvUsbpih1mJ1YxnAKGTiD2/msX/jlQGne1huhm7/tk="
+          },
+          {
+            "email": "5..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "tI9ztGbyc00wn0f2g/K2GlQl9cy0yp/D06JCHdx+jSo="
+          },
+          {
+            "email": "6..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "/8AjHL2oQS1XcYdQY3+N0CXfnKnfnVWadOU/CXiYzQU="
+          },
+          {
+            "email": "7..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "kz6Kobz6CQCke0s/V/EG5aewaUPUWdmubrVWoBrge6o="
+          },
+          {
+            "email": "8..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "CI4Wy2xuR9nu/pXtWJW9+gNR8S9hTW/9cUhCU9w96yM="
+          },
+          {
+            "email": "9..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "heNWSFLzu3oHcT5DqZeki/g4SdZ8O5erCTGavrZ8BeM="
+          },
+          {
+            "email": "10..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "qCTrE2z8j47Izk4nifB2xAOL7NK7tF3EUMPihhxoUes="
+          },
+          {
+            "email": "11..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "f8mH0z6KrTy+RaULmt3Hly18OyiKqbSApAZ7IpVzqDk="
+          },
+          {
+            "email": "12..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "VDvPgKqvaoem8H5HFYx7hdPc5nbmdFrUlKmB+OSRTpQ="
+          },
+          {
+            "email": "13..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "O+VC4M7CATTcyt8atluyun+efTW203vX5w4k8GRJX4w="
+          },
+          {
+            "email": "14..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "mZik+j4thAq9yw9bW8P80rB8BK8s4hnxKPolaidWeFU="
+          },
+          {
+            "email": "15..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "8ct7n1FgnJAD7HCnnEnxwjn14p1vfeOssOx8gW+fAT4="
+          },
+          {
+            "email": "16..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "dezxz+6TDJLblFnlRpRNVlz0VomhHrhIwbuThVBBLMo="
+          },
+          {
+            "email": "17..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "irtuibRYY+vO79WvFoP5J2MLIfqje9AlvJ3JWasow7A="
+          },
+          {
+            "email": "18..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "VtVWadZ8bFC3msbwUjhaNi59a60rNBOrYhcPRGyZYIw="
+          },
+          {
+            "email": "19..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "PGpLiH+N9OnUx0DDrwE1yVzq7m7dlKZTDVAXcHwS2gM="
+          },
+          {
+            "email": "20..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "eDm/LiOxVvqsfAaX8TwBsyDE1VprOP9CBmAJr8F2LY4="
+          },
+          {
+            "email": "21..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "/He44VUGYl0YAiOBp/LTF0MVxCdwIyYJyS+eiVIJHKs="
+          },
+          {
+            "email": "22..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "Dvyp0TWcVpZGtfTUXRnfzEB4tjJAyP1nZdbKDfnVhMo="
+          },
+          {
+            "email": "23..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "f2ENbBiWYECpgVUdpDu5XHkaK4NUvB3TkYQTZs8UpVU="
+          },
+          {
+            "email": "24..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "cJHyQaX09ZDEmhCCwyC5DuaC0zrU5GjbPYqoJaoJD/M="
+          },
+          {
+            "email": "25..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "pR1zW2pt8u+7TNikoCkJWkrjKruF94e1fquz/7nFuZ4="
+          },
+          {
+            "email": "26..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "Jb1jxxm3W3j2vwxGKUsVGDlSLr3OwrVOhumCMtbtNTY="
+          },
+          {
+            "email": "27..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "owh8tP3/nRtTNdKcY6Wt5TIKLK6xW0zl3LkM5HfRCUw="
+          },
+          {
+            "email": "28..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "vPXEKvGdwFrpRN4Ib+xinEEyx9RIBa5sJhpAaQcANbw="
+          },
+          {
+            "email": "29..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "1o9pRqU3WM0jGfsAfVwiNAJOQ3iVp99bktvXarJqusw="
+          },
+          {
+            "email": "30..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "QXffCBEDPm7bTqGAhCSlJObLaOGX3XqvtW5woYKUfBA="
+          },
+          {
+            "email": "31..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "QW4frNmP8dAeRFkMeEsOP9dROxairskjHRMjU5VFBzQ="
+          },
+          {
+            "email": "32..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "zsd3mhoRTvZ5s3vkzD8NIE1u7ERr1nSMmU/+XmBc6l8="
+          },
+          {
+            "email": "33..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "ENsIwqlwmIUG2RT5mwyGkFprt627McmAPzGunrAzdjc="
+          },
+          {
+            "email": "34..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "q+IcbyKQEz9fTHvK3KSjJj/zr2RQiq205EbAJ/GWqFw="
+          },
+          {
+            "email": "35..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "14pH+jls40DnMaF+a032OMLEqHRLlPNKFX4kKRbZWhw="
+          },
+          {
+            "email": "36..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "oAZwlRP+Txb9GEi5D6KnQG7+zebmH4CNitSySuNV+TY="
+          },
+          {
+            "email": "37..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "DoQrmKcsThIrQm3zt7E+GhApVlK1IJbTNIX5qJ/O/FE="
+          },
+          {
+            "email": "38..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "UTgzOLv7BKlxSHCm6ll6ktArb9exKciHTlupp55pAYQ="
+          },
+          {
+            "email": "39..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "4o4KK0rDrVB99OkUYAiuw4JhiIikg3silzxMTo/F+Do="
+          },
+          {
+            "email": "40..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "hJRdxKTmk1jvN71S2W9llNlayAJj/9zA33xXloTmfmk="
+          },
+          {
+            "email": "41..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "L8+uEONWNhZltyS8GSVIsr6+bCpQgDqZLYIrsl4MZpY="
+          },
+          {
+            "email": "42..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "7Z9SdjR+ATGSZqmABwAsGBS6HwbjP9LpOmOsEH4LPgM="
+          },
+          {
+            "email": "43..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "ON3hB0tO68jj7WptvPRUGssWHTjzn/gyeviBF0aaSCc="
+          },
+          {
+            "email": "44..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "cvxK/u23MxQcLZICa+PQ4mF2jdbqp7edOyTCpiGjzAs="
+          },
+          {
+            "email": "45..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "8EwTbzzB23Qcw2uwnON/FviLDU6FTRrElwA189KFBs8="
+          },
+          {
+            "email": "46..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "CLTf0+ZcB0/Y6uE+nqr2DTJ15RT1bnMkKRGv8i9u8OE="
+          },
+          {
+            "email": "47..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "uFr0w0tvvQDOzGGMUGrDYlolG4bG3zHy1TiAOhDO3Ps="
+          },
+          {
+            "email": "48..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "UbCA+eJ9DMmZmBzRuVnn+2HYGBt7DuVQ99X/BxWzUDk="
+          },
+          {
+            "email": "49..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "YpxHdpMRYWiYQasLVydUMbwaCmNnyJWxwTWITPcxcMU="
+          },
+          {
+            "email": "50..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "kbRCuFEqXFs4ckT+3+kkHg8DAB2wOPmiIO+lV3oqZmM="
+          },
+          {
+            "email": "51..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "ALRK6YKGTVJUvblJ6Jo1CINOaPeQuHvFq0W9xEU6Cfc="
+          },
+          {
+            "email": "52..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "PgQ37BFKN82/9ZT75WCp7GvvLomJi9hkcbuXZJp/sYE="
+          },
+          {
+            "email": "53..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "NEAI5iuAHRDzrFZj+umcPk+zmmqhOKRTEMSI1hTOSxY="
+          },
+          {
+            "email": "54..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "Q+iavw+Pk8IfZ7Kc+KgwEJz3RB/KpuCE6VPsGd7G4sc="
+          },
+          {
+            "email": "55..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "0OcsHMuVHf6WZXJcltlVZ5EyxjFjEVy9bZr+KPMPhRI="
+          },
+          {
+            "email": "56..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "oAMWSH6+MBtZh6rhzOeJ7iaFUUNhynIQgiNLrURZyZQ="
+          },
+          {
+            "email": "57..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "mUkb4VXEZ2JNUwsxDQE+H+eqiOhpw2TniX14b8DiyuI="
+          },
+          {
+            "email": "58..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "EHSBO9wBOE+RFU4ZP0pePKquCnbNtrDlVbjmjdgXXVQ="
+          },
+          {
+            "email": "59..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "iCnUI/qXT1wdiB0vwkEt3YWFzIpO5AvnJ/ZS8PNDmAE="
+          },
+          {
+            "email": "60..",
+            "method": "chacha20-ietf-poly1305",
+            "password": "rnTrXAoDCo6IoeTgTU4eXPx5uZ3suorphwv2SqvZphc="
+          }
+        ],
+        "ivCheck": false,
+        "method": "chacha20-ietf-poly1305",
+        "network": "tcp,udp",
+        "password": "3qANDmHplimJ+G7TrkG+k8t4zMyyEVKiJ0PIR8XXirA="
+      },
+      "sniffing": {
+        "destOverride": [
+          "http",
+          "tls",
+          "quic",
+          "fakedns"
+        ],
+        "enabled": false,
+        "metadataOnly": false,
+        "routeOnly": false
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "none",
+        "tcpSettings": {
+          "acceptProxyProtocol": false,
+          "header": {
+            "type": "none"
+          }
+        }
+      },
+      "tag": "inbound-35956"
+    },
+    {
+      "listen": "0.0.0.0",
+      "port": 26931,
+      "protocol": "vmess",
+      "settings": {
+        "clients": [
+          {
+            "email": "dp10ts2d",
+            "flow": "",
+            "id": "9d15e541-9524-474a-ae2e-28014c98301b",
+            "password": ""
+          },
+          {
+            "email": "1",
+            "id": "606456cc-6a59-48d5-b5c4-c67fd422af1b"
+          },
+          {
+            "email": "2",
+            "id": "0e4f09d5-8b86-49a4-b5d6-79a334fccc3e"
+          },
+          {
+            "email": "3",
+            "id": "6f336ec7-1a1e-4ad9-b1da-49b3e9365497"
+          },
+          {
+            "email": "4",
+            "id": "4efd987d-4b63-4a33-a295-1bdb0ffc355a"
+          },
+          {
+            "email": "5",
+            "id": "b907ac75-136a-4b8f-b7af-c964c6a9fb10"
+          },
+          {
+            "email": "6",
+            "id": "ea91be29-884f-4310-93a4-71bf9e556067"
+          },
+          {
+            "email": "7",
+            "id": "7540f468-8e0d-44fa-955d-43c285041cd6"
+          },
+          {
+            "email": "8",
+            "id": "e406f326-f7e0-4e29-b6a7-83a36f590d65"
+          },
+          {
+            "email": "9",
+            "id": "23facdaa-ecf3-4b55-81a5-c2faaf7d7935"
+          },
+          {
+            "email": "10",
+            "id": "5f7c050e-8872-49e4-9410-7ff78f1266ca"
+          },
+          {
+            "email": "11",
+            "id": "b46534c0-fbdd-44b2-8592-f45b59de60e7"
+          },
+          {
+            "email": "12",
+            "id": "250a6263-1f75-4e8a-b7b1-6e32bbf1db51"
+          },
+          {
+            "email": "13",
+            "id": "4d6c9860-df0d-41ed-bf93-6dc9d90286c6"
+          },
+          {
+            "email": "14",
+            "id": "b0329685-f835-4f2e-840d-ae22cfb64260"
+          },
+          {
+            "email": "15",
+            "id": "9123781c-26e6-4660-863c-c7dce3d9cfe0"
+          },
+          {
+            "email": "16",
+            "id": "ad0618ea-d5e7-4c9f-af3c-fd5f87f99fef"
+          },
+          {
+            "email": "17",
+            "id": "80bd4d7f-deea-4e83-8f89-0c0a901f1960"
+          },
+          {
+            "email": "18",
+            "id": "995e8d92-3c8e-4786-bd5b-ff4eac945d36"
+          },
+          {
+            "email": "19",
+            "id": "f197a8d6-fbea-4500-a155-35814da6cdec"
+          },
+          {
+            "email": "20",
+            "id": "94c960a0-8dd3-478e-b532-f5145d68f660"
+          },
+          {
+            "email": "21",
+            "id": "71a37fe5-effb-4984-b57f-101087fff1a6"
+          },
+          {
+            "email": "22",
+            "id": "273c3d5a-69a0-43b2-8baf-c537e6aa27e8"
+          },
+          {
+            "email": "23",
+            "id": "cebbfa02-3089-4e24-8905-a9db94623046"
+          },
+          {
+            "email": "24",
+            "id": "4e181c97-a370-42d8-9f12-9a867e31c7d7"
+          },
+          {
+            "email": "25",
+            "id": "088b1c75-9405-43aa-9b9a-9ba170135078"
+          },
+          {
+            "email": "26",
+            "id": "b5003d6a-0a48-437c-b338-10a7d6e3d653"
+          },
+          {
+            "email": "27",
+            "id": "89ebfd8f-eeab-45c0-86c4-8200198826df"
+          },
+          {
+            "email": "28",
+            "id": "59a482b8-bafa-4a24-8d49-8ebbebb9ea6f"
+          },
+          {
+            "email": "29",
+            "id": "885e628b-8477-4d7a-9a84-8d9ecdf57a61"
+          },
+          {
+            "email": "30",
+            "id": "278f1774-8985-45e5-84e2-3db20f31f62f"
+          }
+        ]
+      },
+      "sniffing": {
+        "destOverride": [
+          "http",
+          "tls",
+          "quic",
+          "fakedns"
+        ],
+        "enabled": false,
+        "metadataOnly": false,
+        "routeOnly": false
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "none",
+        "tcpSettings": {
+          "acceptProxyProtocol": false,
+          "header": {
+            "type": "none"
+          }
+        }
+      },
+      "tag": "inbound-26931"
+    }
+  ],
+  "log": {
+    "access": "none",
+    "dnsLog": false,
+    "error": "",
+    "loglevel": "warning",
+    "maskAddress": ""
+  },
+  "metrics": {
+    "listen": "127.0.0.1:11111",
+    "tag": "metrics_out"
+  },
+  "observatory": null,
+  "outbounds": [
+    {
+      "protocol": "freedom",
+      "settings": {
+        "domainStrategy": "AsIs",
+        "noises": [],
+        "redirect": ""
+      },
+      "tag": "direct"
+    },
+    {
+      "protocol": "blackhole",
+      "settings": {},
+      "tag": "blocked"
+    }
+  ],
+  "policy": {
+    "levels": {
+      "0": {
+        "statsUserDownlink": true,
+        "statsUserUplink": true
+      }
+    },
+    "system": {
+      "statsInboundDownlink": true,
+      "statsInboundUplink": true,
+      "statsOutboundDownlink": false,
+      "statsOutboundUplink": false
+    }
+  },
+  "reverse": null,
+  "routing": {
+    "domainStrategy": "AsIs",
+    "rules": [
+      {
+        "inboundTag": [
+          "api"
+        ],
+        "outboundTag": "api",
+        "type": "field"
+      },
+      {
+        "ip": [
+          "geoip:private"
+        ],
+        "outboundTag": "blocked",
+        "type": "field"
+      },
+      {
+        "outboundTag": "blocked",
+        "protocol": [
+          "bittorrent"
+        ],
+        "type": "field"
+      }
+    ]
+  },
+  "stats": {},
+  "transport": null
+}
